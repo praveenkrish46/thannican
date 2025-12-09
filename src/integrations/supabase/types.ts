@@ -14,7 +14,66 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      advertiser_leads: {
+        Row: {
+          company: string
+          created_at: string
+          email: string
+          estimated_budget: string
+          id: string
+          name: string
+          phone: string | null
+        }
+        Insert: {
+          company: string
+          created_at?: string
+          email: string
+          estimated_budget: string
+          id?: string
+          name: string
+          phone?: string | null
+        }
+        Update: {
+          company?: string
+          created_at?: string
+          email?: string
+          estimated_budget?: string
+          id?: string
+          name?: string
+          phone?: string | null
+        }
+        Relationships: []
+      }
+      distributor_leads: {
+        Row: {
+          created_at: string
+          email: string
+          estimated_attendees: string
+          event_date: string | null
+          id: string
+          name: string
+          organization: string
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          estimated_attendees: string
+          event_date?: string | null
+          id?: string
+          name: string
+          organization: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          estimated_attendees?: string
+          event_date?: string | null
+          id?: string
+          name?: string
+          organization?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
